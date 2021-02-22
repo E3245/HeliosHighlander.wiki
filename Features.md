@@ -9,8 +9,8 @@ It's no secret that Chimera Squad and XCom 2 share very similar code. However, t
 
 * Issue [#4](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/4): Allows mods to set up Event Listener classes with specified Deferral and Priority, similar to `X2AbilityTrigger_EventListener`.
 * Issue [#15](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/15): De-privatized variables in `XComIdleAnimationStateMachine.uc`.
-* Issue [#20](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/20): Reaper's Banish and Death Blossom now properly visualizes subsequent shots.
-* Issue [#123](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/123): Rebuild PerkContentCache during `OnPostTemplatesCreated` to improve handling for PerkContent attachments to Units.
+* Issue [#20](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/20): Reaper's Banish (`SoulReaper`) and Annihilate (`SoulHarvester`) now properly visualize subsequent shots.
+* Issue [#123](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/123): Rebuild `PerkContentCache` during `OnPostTemplatesCreated` to improve handling for PerkContent attachments to Units.
 * Issue [#157](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/157): Allow Mods/DLC to alter mission data after SitRep creation (as `PostMissionCreation()`) 
 * Issue [#258](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/258): `UIPanel.AS_SetMCColor` allows changing of arbitrary colors within MC
 * Issue [#269](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/269): Fix some edge cases in `XComIdleAnimationStateMachine` regarding idle animations, targeting, and step-outs. Does not affect any breaching logic, if any.
