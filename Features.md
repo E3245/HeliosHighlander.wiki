@@ -1,0 +1,38 @@
+It's no secret that Chimera Squad and XCom 2 share very similar code. However, there's some differences that prevent us from implementing most features; the most notable ones are any gamestates that involve the Geoscape, ADVENT, Aliens, Chosen, Resistance, Rulers, and XComHQ (Last one is replaced with XComGameState_HeadquartersDio) are deprecated, and the strategy and tactical presentations and strategy rules. Any minor changes to implemented X2WOTCCommunityHighlander features are documented.
+
+# X2WOTCCommunityHighlander Issues implemented
+
+* Issue #4: Allows mods to set up Event Listener classes with specified Deferral and Priority, similar to `X2AbilityTrigger_EventListener`.
+* Issue #15: De-privatized variables in `XComIdleAnimationStateMachine.uc`.
+* Issue #20: Reaper's Banish and Death Blossom now properly visualizes subsequent shots.
+* Issue #123: Rebuild PerkContentCache during `OnPostTemplatesCreated` to improve handling for PerkContent attachments to Units.
+* Issue #157: Allow Mods/DLC to alter mission data after SitRep creation (as `PostMissionCreation()`) 
+* Issue #258: `UIPanel.AS_SetMCColor` allows changing of arbitrary colors within MC
+* Issue #269: Fix some edge cases in `XComIdleAnimationStateMachine` regarding idle animations, targeting, and step-outs. Does not affect any breaching logic, if any.
+* Issue #273: Fix an issue causing Rapid Fire/Chain Shot/Banish/... entering cover early
+* Issue #393: The `OverrideClipSize` event allows mods to override Clip Size of a weapon after it has been modified by weapon upgrades and/or loaded ammo.
+* Issue #426: Fix `X2AbilityToHitCalc_StandardAim` discarding unfavorable (for XCOM) changes to hit results from effects. There is no implementation as it is the default behavior in Chimera Squad. Listing the Issue here as a note for future users.
+* Issue #501: `SubscribeToOnInput`, `SubscribeToOnInputForScreen` functionality
+* Issue #869: Specifies that a listener template should be registered before campaign initialization occurs so that it can respond to events fired during that initialization.
+
+# New features in Helios Highlander
+
+* Moved important screens shortcuts and camera functionality to Presentation Base to maintain agnostic presentation layers and reduce the number of screen overrides
+* Overhauled how screens fetch the important Strategy screens (PrimaryStrategyLayer, StrategyHUD, etc.) to Presentation Base. Removed hard class references in favor of agnostic variable references in Presentation Base.
+* Allow custom screens to manipulate `DioBaseTriggerVolume.uc` input commands
+* Custom `EndBattle()` functionality using `X2DownloadableContentInfo::OnMissionEndBattle();`
+* Fixed an issue with subclassing `UIDIOStrategyMap_AssignmentBubble`. Custom assignments would get hidden before they had a chance to update its data.
+* `UIPanel.AS_SetMCAlpha()` allows changing of alpha within MC.
+* Fixed a bug in `X2Condition_TemplarFocus` where it had a static reference to the Max Focus Level. Now it will attempt to use the Max Focus within the `XComGameState_Unit`'s `XComGameState_Effect_TemplarFocus` or subclasses
+* Added a Hook in `X2ExperienceConfig` to allow modders to modify XP.
+* New `EStrategyNotificationType` Types
+* `RetrieveStrategySessionCommand()` DLC hook to mitigate static reference.
+* `X2WeaponTemplate::bIsGenericWeapon` option to allow agents to equip weapons while not being a true Epic weapon.
+* Invoked `Suppress UICore` console command after `PrintScreenStack()` for `UIPrintStateStack()` console command
+* `OverrideGameInfoClass()` DLC hook from robojumper's End of the Cycle prototype.
+* Allow custom gameinfos to have custom savegame headers using `GetSaveGameHeader()` as a final fallback.
+* Fixed `OnPostMission()` not running after a mission.
+* Un-privated functions and variables in `XComGameState_DioStrategyScheduler` for better object inheritence.
+* Allows mods to use custom values and images for subclassed `XComGameState_Effect_TemplarFocus`.
+* `XComGameState_Unit::CapturedUnits` is cleared on Tactical Start
+* Moved `CachedTargetLocationTag` and `ArmoryAttentionCount` to Presentation Base
