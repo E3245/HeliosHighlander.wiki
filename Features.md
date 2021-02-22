@@ -1,6 +1,11 @@
 It's no secret that Chimera Squad and XCom 2 share very similar code. However, there's some differences that prevent us from implementing most features; the most notable ones are any gamestates that involve the Geoscape, ADVENT, Aliens, Chosen, Resistance, Rulers, and XComHQ (Last one is replaced with XComGameState_HeadquartersDio) are deprecated, and the strategy and tactical presentations and strategy rules. Any minor changes to implemented X2WOTCCommunityHighlander features are documented.
 
-# X2WOTCCommunityHighlander Issues implemented
+## RealityHighlander Issues implemented
+* `UIArmory_MainMenu` and `UIArmory_AndroidUpgrades`: Uses a new function called IsLikeAndroidForArmory to enable the usage of android upgrades on units that aren't normal androids.
+* `XComTacticalMissionManager`: Modifies the function CreateObjective_Encounter so what team an encounter spawns into is configurable. It can also now handle spawning encounters that are more than one unit in size, and make sure an encounter objective is properly randomized if it's configured to be so.
+* `GatherSpawnObjectives` change: custom subobjectives can successfully be used. Adds the function `MissionSubTypeSupported` as well.
+
+## X2WOTCCommunityHighlander Issues implemented
 
 * Issue #4: Allows mods to set up Event Listener classes with specified Deferral and Priority, similar to `X2AbilityTrigger_EventListener`.
 * Issue #15: De-privatized variables in `XComIdleAnimationStateMachine.uc`.
@@ -15,7 +20,7 @@ It's no secret that Chimera Squad and XCom 2 share very similar code. However, t
 * Issue #501: `SubscribeToOnInput`, `SubscribeToOnInputForScreen` functionality
 * Issue #869: Specifies that a listener template should be registered before campaign initialization occurs so that it can respond to events fired during that initialization.
 
-# New features in Helios Highlander
+## New features in Helios Highlander
 
 * Moved important screens shortcuts and camera functionality to Presentation Base to maintain agnostic presentation layers and reduce the number of screen overrides
 * Overhauled how screens fetch the important Strategy screens (PrimaryStrategyLayer, StrategyHUD, etc.) to Presentation Base. Removed hard class references in favor of agnostic variable references in Presentation Base.
