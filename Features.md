@@ -7,18 +7,18 @@ It's no secret that Chimera Squad and XCom 2 share very similar code. However, t
 
 ## X2WOTCCommunityHighlander Issues implemented
 
-* Issue #4: Allows mods to set up Event Listener classes with specified Deferral and Priority, similar to `X2AbilityTrigger_EventListener`.
-* Issue #15: De-privatized variables in `XComIdleAnimationStateMachine.uc`.
-* Issue #20: Reaper's Banish and Death Blossom now properly visualizes subsequent shots.
-* Issue #123: Rebuild PerkContentCache during `OnPostTemplatesCreated` to improve handling for PerkContent attachments to Units.
-* Issue #157: Allow Mods/DLC to alter mission data after SitRep creation (as `PostMissionCreation()`) 
-* Issue #258: `UIPanel.AS_SetMCColor` allows changing of arbitrary colors within MC
-* Issue #269: Fix some edge cases in `XComIdleAnimationStateMachine` regarding idle animations, targeting, and step-outs. Does not affect any breaching logic, if any.
-* Issue #273: Fix an issue causing Rapid Fire/Chain Shot/Banish/... entering cover early
-* Issue #393: The `OverrideClipSize` event allows mods to override Clip Size of a weapon after it has been modified by weapon upgrades and/or loaded ammo.
-* Issue #426: Fix `X2AbilityToHitCalc_StandardAim` discarding unfavorable (for XCOM) changes to hit results from effects. There is no implementation as it is the default behavior in Chimera Squad. Listing the Issue here as a note for future users.
-* Issue #501: `SubscribeToOnInput`, `SubscribeToOnInputForScreen` functionality
-* Issue #869: Specifies that a listener template should be registered before campaign initialization occurs so that it can respond to events fired during that initialization.
+* Issue [#4](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/4): Allows mods to set up Event Listener classes with specified Deferral and Priority, similar to `X2AbilityTrigger_EventListener`.
+* Issue [#15](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/15): De-privatized variables in `XComIdleAnimationStateMachine.uc`.
+* Issue [#20](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/20): Reaper's Banish and Death Blossom now properly visualizes subsequent shots.
+* Issue [#123](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/123): Rebuild PerkContentCache during `OnPostTemplatesCreated` to improve handling for PerkContent attachments to Units.
+* Issue [#157](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/157): Allow Mods/DLC to alter mission data after SitRep creation (as `PostMissionCreation()`) 
+* Issue [#258](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/258): `UIPanel.AS_SetMCColor` allows changing of arbitrary colors within MC
+* Issue [#269](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/269): Fix some edge cases in `XComIdleAnimationStateMachine` regarding idle animations, targeting, and step-outs. Does not affect any breaching logic, if any.
+* Issue [#273](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/273): Fix an issue causing Rapid Fire/Chain Shot/Banish/... entering cover early
+* Issue [#393](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/393): The `OverrideClipSize` event allows mods to override Clip Size of a weapon after it has been modified by weapon upgrades and/or loaded ammo.
+* Issue [#426](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/426): Fix `X2AbilityToHitCalc_StandardAim` discarding unfavorable (for XCOM) changes to hit results from effects. There is no implementation as it is the default behavior in Chimera Squad. Listing the Issue here as a note for future users.
+* Issue [#501](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/501): `SubscribeToOnInput`, `SubscribeToOnInputForScreen` functionality
+* Issue [#869](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/869): Specifies that a listener template should be registered before campaign initialization occurs so that it can respond to events fired during that initialization.
 
 ## New features in Helios Highlander
 
