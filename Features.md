@@ -43,5 +43,5 @@ It's no secret that Chimera Squad and XCom 2 share very similar code. However, t
 * Moved `CachedTargetLocationTag` and `ArmoryAttentionCount` to Presentation Base
 * Issue [#1](https://github.com/E3245/HeliosHighlander/issues/1): Replaced hard references in `X2DialogueTags` to the original strategy presentation layer with more agnostic methods.
 * Issue [#6](https://github.com/E3245/HeliosHighlander/issues/6): Fixed issue where the notification event triggers would not send the Gamestate as well.
-* Issue [#8](https://github.com/E3245/HeliosHighlander/issues/8): Fixed cleansing Unconscious from a unit would not properly animate the unit. The fix was ported from XCom 2: War of the Chosen.
+* Issue [#8](https://github.com/E3245/HeliosHighlander/issues/8): Fixed an issue where cleansing the Unconscious effect from a unit would not properly re-animate the unit. The fix was ported from XCom 2: War of the Chosen.
 * Issue [#10](https://github.com/E3245/HeliosHighlander/issues/10): Allow effects to mask units from Timeline.
