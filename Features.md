@@ -45,3 +45,4 @@ It's no secret that Chimera Squad and XCom 2 share very similar code. However, t
 * Issue [#6](https://github.com/E3245/HeliosHighlander/issues/6): Fixed issue where the notification event triggers would not send the Gamestate as well.
 * Issue [#8](https://github.com/E3245/HeliosHighlander/issues/8): Fixed an issue where cleansing the Unconscious effect from a unit would not properly re-animate the unit. The fix was ported from XCom 2: War of the Chosen.
 * Issue [#10](https://github.com/E3245/HeliosHighlander/issues/10): Allow effects to mask units from Timeline.
+* Issue [#13](https://github.com/E3245/HeliosHighlander/issues/10): Allow Dark Events to enable `ExplosiveFalloff` Second Wave Option. SWO still takes precedence over any Dark Events.
