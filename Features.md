@@ -45,4 +45,7 @@ It's no secret that Chimera Squad and XCom 2 share very similar code. However, t
 * Issue [#6](https://github.com/E3245/HeliosHighlander/issues/6): Fixed issue where the notification event triggers would not send the Gamestate as well.
 * Issue [#8](https://github.com/E3245/HeliosHighlander/issues/8): Fixed an issue where cleansing the Unconscious effect from a unit would not properly re-animate the unit. The fix was ported from XCom 2: War of the Chosen.
 * Issue [#10](https://github.com/E3245/HeliosHighlander/issues/10): Allow effects to mask units from Timeline.
-* Issue [#13](https://github.com/E3245/HeliosHighlander/issues/10): Allow Dark Events to enable `ExplosiveFalloff` Second Wave Option. SWO still takes precedence over any Dark Events.
+* Issue [#13](https://github.com/E3245/HeliosHighlander/issues/13): Allow Dark Events to enable `ExplosiveFalloff` Second Wave Option. SWO still takes precedence over any Dark Events.
+* Issue [#15](https://github.com/E3245/HeliosHighlander/issues/15): Allow Dark Events to disable HP updates from `UIUnitFlag` and only show Max HP. Does not disable the HP bar completely.
+* Issue [#16](https://github.com/E3245/HeliosHighlander/issues/16): Added common method of testing if a Tactical Tag is active. 
+* Issue [#21](https://github.com/E3245/HeliosHighlander/issues/21): Allow Event Listeners to open or close Alternate Markets during `OnTurnUpkeep`.
