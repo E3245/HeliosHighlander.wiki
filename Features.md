@@ -49,3 +49,6 @@ It's no secret that Chimera Squad and XCom 2 share very similar code. However, t
 * Issue [#15](https://github.com/E3245/HeliosHighlander/issues/15): Allow Dark Events to disable HP updates from `UIUnitFlag` and only show Max HP. Does not disable the HP bar completely.
 * Issue [#16](https://github.com/E3245/HeliosHighlander/issues/16): Added common method of testing if a Tactical Tag is active. 
 * Issue [#21](https://github.com/E3245/HeliosHighlander/issues/21): Allow Event Listeners to open or close Alternate Markets during `OnTurnUpkeep`.
+* Issue [#23](https://github.com/E3245/HeliosHighlander/issues/23): Added an event trigger when Verge's Neural Network is cleansed from a unit.
+* Issue [#23](https://github.com/E3245/HeliosHighlander/issues/27): Added an event trigger to manipulate Cover Mitigation calculations.
+* Issue [#33](https://github.com/E3245/HeliosHighlander/issues/33): Fixed an issue where weapons with Quantities were removed from the inventory completely when unequipping them.
