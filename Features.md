@@ -21,7 +21,8 @@ It's no secret that Chimera Squad and XCom 2 share very similar code. However, t
 * Issue [#869](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/869): Specifies that a listener template should be registered before campaign initialization occurs so that it can respond to events fired during that initialization.
 
 ## New features in Helios Highlander
-
+This is the list of features that are included, separated by version release number.
+### Version 1.00 [641981f]
 * Moved important screens shortcuts and camera functionality to Presentation Base to maintain agnostic presentation layers and reduce the number of screen overrides
 * Overhauled how screens fetch the important Strategy screens (PrimaryStrategyLayer, StrategyHUD, etc.) to Presentation Base. Removed hard class references in favor of agnostic variable references in Presentation Base.
 * Allow custom screens to manipulate `DioBaseTriggerVolume.uc` input commands
@@ -50,5 +51,24 @@ It's no secret that Chimera Squad and XCom 2 share very similar code. However, t
 * Issue [#16](https://github.com/E3245/HeliosHighlander/issues/16): Added common method of testing if a Tactical Tag is active. 
 * Issue [#21](https://github.com/E3245/HeliosHighlander/issues/21): Allow Event Listeners to open or close Alternate Markets during `OnTurnUpkeep`.
 * Issue [#23](https://github.com/E3245/HeliosHighlander/issues/23): Added an event trigger when Verge's Neural Network is cleansed from a unit.
-* Issue [#23](https://github.com/E3245/HeliosHighlander/issues/27): Added an event trigger to manipulate Cover Mitigation calculations.
+* Issue [#27](https://github.com/E3245/HeliosHighlander/issues/27): ~~Added an event trigger to manipulate Cover Mitigation calculations.~~ Superseded by Issue [#50](https://github.com/E3245/HeliosHighlander/issues/50).
 * Issue [#33](https://github.com/E3245/HeliosHighlander/issues/33): Fixed an issue where weapons with Quantities were removed from the inventory completely when unequipping them.
+* Issue [#37](https://github.com/E3245/HeliosHighlander/issues/37)/WotC CHL [#419](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/419): Added `AbilityTagExpandHandler_CH()` for Chimera Squad.
+### Version 1.01 Hotfix [f5af238]
+* Issue [#39](https://github.com/E3245/HeliosHighlander/issues/39): Un-privated variables in `XComParcelManager.uc`, and added methods to insert into and remove entries from the config variables.
+### Version 1.02 [Dropped]
+### Version 1.03 [daeafa4]
+* Issue [#43](https://github.com/E3245/HeliosHighlander/issues/43): Un-privated functions and variables in `XComStrategyMusicManager` and `XComTacticalMusicManager`.
+* Issue [#45](https://github.com/E3245/HeliosHighlander/issues/45)/WotC CHL [#555](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/555): OverrideHitChanceFn delegate for Chimera Squad.
+* Issue [#47](https://github.com/E3245/HeliosHighlander/issues/47)/WotC CHL [#903](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/903): Override Remove `ReserveActionPoints` behavior when taking any damage, for Chimera Squad.
+* Issue [#50](https://github.com/E3245/HeliosHighlander/issues/50): Superseeds [#27](https://github.com/E3245/HeliosHighlander/issues/27). Uses a delegate to modify cover mitigation values.
+* Issue [#51](https://github.com/E3245/HeliosHighlander/issues/51): Allows dark events to add Breach modifiers to all breach types.
+* Issue [#52](https://github.com/E3245/HeliosHighlander/issues/52): Visualizer Templates that modifies certain visualizers within `XCGSContext_TacticalGameRule`.
+* Issue [#56](https://github.com/E3245/HeliosHighlander/issues/56): New Strategy Notification Enumerated value
+* Issue [#57](https://github.com/E3245/HeliosHighlander/issues/57): `XCGS_AIReinforcementSpawner::InitiateReinforcements()` Event hook.
+* Issue [#58](https://github.com/E3245/HeliosHighlander/issues/58): Fixed a bug where infinite persistent effects applied on XCom would persist after Tactical Game End, even if `bPersistThroughTacticalGameEnd` is false.
+* Issue [#59](https://github.com/E3245/HeliosHighlander/issues/59): `XCGS_Unit::ProgressScars()` Event hook.
+* Issue [#60](https://github.com/E3245/HeliosHighlander/issues/60)/WotC CHL [#890](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/890): Allow Event listeners to modify ability contexts without having to build an additional ability or deal with compatibility issues.
+* Issue [#61](https://github.com/E3245/HeliosHighlander/issues/61): `XCGS_Item.ContainedItems` support for `SeqAct_PutItemInGameObject::AddLootItem()`.
+* Issue [#62](https://github.com/E3245/HeliosHighlander/issues/62): Un-privated functions and variables in `X2DioStrategyActionTemplate`.
+* Issue [#63](https://github.com/E3245/HeliosHighlander/issues/63): Un-privated functions in `X2Effect_Knockback`.
